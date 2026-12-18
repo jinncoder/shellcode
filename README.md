@@ -13,7 +13,7 @@ zig build run -Dasm=src/shellcode.null.S
 Work on a `.S` file.
 
 ```bash
-zig build  --watch -Dasm=src/shellcode.plain.S
+zig build run --watch -Dasm=src/shellcode.plain.S
 ```
 
 ## Debugger
